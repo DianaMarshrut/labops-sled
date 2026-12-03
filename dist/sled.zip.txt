@@ -1,4 +1,4 @@
-sha256 b2909fc1557ffe9ee314be8a4aabc31b06a1030c2df9ed042c6757f1b03a2afa
+sha256 27bfb298ba279b55952607bcda29fcb68bc1ca55e109d322ca41be4337c0eeff
 sled/SKILL.md
 sled/references/sources.md
 sled/templates/protocol.md
